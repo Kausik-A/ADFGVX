@@ -1,1 +1,4 @@
 === k = 32 ===
+  k=32: 13960 vanishing rows
+  dephased BH(6,32) matrices: 2592 (from 13960 vanishing rows; 335.4s)
+  equivalence classes: 9 (1.9s)

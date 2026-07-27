@@ -1,0 +1,3 @@
+H1=F6: G(gamma1-orbit) all zero: True; G(gamma2-orbit) all zero: True (nonzero count 0/20)
+H2=F^dag C: G(gamma1-orbit) all zero: True; G(gamma2-orbit) all zero: True (nonzero count 0/20)
+H3=C^dag: G(gamma1-orbit) all zero: True; G(gamma2-orbit) all zero: True (nonzero count 0/20)

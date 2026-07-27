@@ -1,0 +1,9 @@
+b6 pin=b6:y=zeta3 char=32003: 398 sigma classes (sigma ~ sigma^-1)
+  progress 50/398: 50 INFEASIBLE (6s)
+  progress 100/398: 100 INFEASIBLE (12s)
+  progress 150/398: 150 INFEASIBLE (18s)
+  progress 200/398: 200 INFEASIBLE (23s)
+  progress 250/398: 250 INFEASIBLE (29s)
+  progress 300/398: 300 INFEASIBLE (35s)
+  progress 350/398: 350 INFEASIBLE (40s)
+DONE: 398/398 INFEASIBLE, 0 TIMEOUT
