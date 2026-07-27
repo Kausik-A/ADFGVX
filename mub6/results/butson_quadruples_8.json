@@ -1,0 +1,28 @@
+[
+ {
+  "k": 8,
+  "n_rows": 640,
+  "n_dephased": 432,
+  "n_classes": 3,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 1,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 2,
+    "n_unbiased_vectors": 8,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ }
+]

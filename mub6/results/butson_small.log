@@ -1,0 +1,23 @@
+=== k = 2 ===
+  k=2: 10 vanishing rows
+  dephased BH(6,2) matrices: 0 (from 10 vanishing rows; 0.0s)
+=== k = 3 ===
+  k=3: 30 vanishing rows
+  dephased BH(6,3) matrices: 12 (from 30 vanishing rows; 0.0s)
+  equivalence classes: 1 (0.0s)
+  class 0: |U|=0 bases=0 quadruples=0 (0.0s)
+=== k = 4 ===
+  k=4: 100 vanishing rows
+  dephased BH(6,4) matrices: 72 (from 100 vanishing rows; 0.0s)
+  equivalence classes: 1 (0.1s)
+  class 0: |U|=0 bases=0 quadruples=0 (0.0s)
+=== k = 6 ===
+  k=6: 340 vanishing rows
+  dephased BH(6,6) matrices: 312 (from 340 vanishing rows; 0.0s)
+  equivalence classes: 5 (0.2s)
+  class 0: |U|=0 bases=0 quadruples=0 (0.0s)
+  class 1: |U|=0 bases=0 quadruples=0 (0.0s)
+  class 2: |U|=0 bases=0 quadruples=0 (0.0s)
+  class 3: |U|=0 bases=0 quadruples=0 (0.0s)
+  class 4: |U|=0 bases=0 quadruples=0 (0.0s)
+done.

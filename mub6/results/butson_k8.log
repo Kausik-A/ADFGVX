@@ -1,0 +1,8 @@
+=== k = 8 ===
+  k=8: 640 vanishing rows
+  dephased BH(6,8) matrices: 432 (from 640 vanishing rows; 0.1s)
+  equivalence classes: 3 (0.3s)
+  class 0: |U|=0 bases=0 quadruples=0 (0.1s)
+  class 1: |U|=0 bases=0 quadruples=0 (0.0s)
+  class 2: |U|=8 bases=0 quadruples=0 (0.1s)
+done.

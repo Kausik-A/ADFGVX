@@ -1,0 +1,744 @@
+[
+ {
+  "k": 24,
+  "n_rows": 8350,
+  "n_dephased": 7584,
+  "n_classes": 50,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 12,
+    "n_bases": 4,
+    "n_quadruples": 0
+   },
+   {
+    "class": 1,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 2,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 3,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 4,
+    "n_unbiased_vectors": 6,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 5,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 6,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 7,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 8,
+    "n_unbiased_vectors": 6,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 9,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 10,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 11,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 12,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 13,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 14,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 15,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 16,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 17,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 18,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 19,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 20,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 21,
+    "n_unbiased_vectors": 6,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 22,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 23,
+    "n_unbiased_vectors": 40,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 24,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 25,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 26,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 27,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 28,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 29,
+    "n_unbiased_vectors": 24,
+    "n_bases": 4,
+    "n_quadruples": 0
+   },
+   {
+    "class": 30,
+    "n_unbiased_vectors": 24,
+    "n_bases": 4,
+    "n_quadruples": 0
+   },
+   {
+    "class": 31,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 32,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 33,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 34,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 35,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 36,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 37,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 38,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 39,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 40,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 41,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 42,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 43,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 44,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 45,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 46,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 47,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 48,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 49,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ },
+ {
+  "k": 30,
+  "n_rows": 13900,
+  "n_dephased": 8952,
+  "n_classes": 71,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 1,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 2,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 3,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 4,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 5,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 6,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 7,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 8,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 9,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 10,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 11,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 12,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 13,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 14,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 15,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 16,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 17,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 18,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 19,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 20,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 21,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 22,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 23,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 24,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 25,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 26,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 27,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 28,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 29,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 30,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 31,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 32,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 33,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 34,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 35,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 36,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 37,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 38,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 39,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 40,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 41,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 42,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 43,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 44,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 45,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 46,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 47,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 48,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 49,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 50,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 51,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 52,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 53,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 54,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 55,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 56,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 57,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 58,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 59,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 60,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 61,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 62,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 63,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 64,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 65,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 66,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 67,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 68,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 69,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 70,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ }
+]

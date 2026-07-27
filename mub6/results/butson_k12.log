@@ -1,0 +1,18 @@
+=== k = 12 ===
+  k=12: 1930 vanishing rows
+  dephased BH(6,12) matrices: 2184 (from 1930 vanishing rows; 0.6s)
+  equivalence classes: 13 (1.4s)
+  class 0: |U|=12 bases=4 quadruples=0 (0.9s)
+  class 1: |U|=0 bases=0 quadruples=0 (0.6s)
+  class 2: |U|=6 bases=0 quadruples=0 (0.7s)
+  class 3: |U|=0 bases=0 quadruples=0 (0.4s)
+  class 4: |U|=6 bases=0 quadruples=0 (0.8s)
+  class 5: |U|=0 bases=0 quadruples=0 (0.6s)
+  class 6: |U|=0 bases=0 quadruples=0 (0.3s)
+  class 7: |U|=6 bases=0 quadruples=0 (0.8s)
+  class 8: |U|=0 bases=0 quadruples=0 (0.7s)
+  class 9: |U|=0 bases=0 quadruples=0 (0.4s)
+  class 10: |U|=0 bases=0 quadruples=0 (0.4s)
+  class 11: |U|=0 bases=0 quadruples=0 (0.3s)
+  class 12: |U|=0 bases=0 quadruples=0 (0.6s)
+done.

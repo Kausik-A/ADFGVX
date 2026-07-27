@@ -1,0 +1,75 @@
+[
+ {
+  "k": 2,
+  "n_rows": 10,
+  "n_dephased": 0,
+  "n_classes": 0,
+  "results": []
+ },
+ {
+  "k": 3,
+  "n_rows": 30,
+  "n_dephased": 12,
+  "n_classes": 1,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ },
+ {
+  "k": 4,
+  "n_rows": 100,
+  "n_dephased": 72,
+  "n_classes": 1,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ },
+ {
+  "k": 6,
+  "n_rows": 340,
+  "n_dephased": 312,
+  "n_classes": 5,
+  "results": [
+   {
+    "class": 0,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 1,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 2,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 3,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   },
+   {
+    "class": 4,
+    "n_unbiased_vectors": 0,
+    "n_bases": 0,
+    "n_quadruples": 0
+   }
+  ]
+ }
+]
